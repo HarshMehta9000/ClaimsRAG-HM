@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment files
+.env
+
+# Local caches and outputs
+data/.cache/
+*.json
+!data/ingestion_manifest.json
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/

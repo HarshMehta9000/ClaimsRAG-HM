@@ -1,0 +1,14 @@
+pandas
+numpy
+scipy
+scikit-learn
+sentence-transformers
+networkx
+watchdog
+python-dotenv
+openai>=1.0.0
+fastapi
+uvicorn[standard]
+pydantic
+python-multipart
+pytest

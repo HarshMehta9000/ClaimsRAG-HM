@@ -17,6 +17,12 @@
 
 ![ClaimsRAG Pro Hero](docs/assets/claimsrag-hero.png)
 
+### Live interactive demo: **[claimsrag-pro.vercel.app](https://claimsrag-pro.vercel.app)**
+
+<a href="https://claimsrag-pro.vercel.app"><img alt="Live Demo" src="https://img.shields.io/badge/Live_demo-claimsrag--pro.vercel.app-14b8a6?style=for-the-badge&logo=vercel"></a>
+
+An interactive, offline-first simulation of this pipeline: a live claims pipeline, a 3D denial-embedding vector search, a GraphRAG payer explorer, a claims terminal, and a security / governance panel, all running on the real dataset.
+
 </div>
 
 ---

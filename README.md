@@ -27,6 +27,36 @@ An interactive, offline-first simulation of this pipeline: a live claims pipelin
 
 ---
 
+## Interactive walkthrough
+
+> **Live:** [claimsrag-pro.vercel.app](https://claimsrag-pro.vercel.app) · the interactive elements below all run on the real 300-claim dataset (nothing is invented; every figure is recomputed live).
+
+**The live pipeline** — a question's journey: ingest, validate, dedup, route, retrieve, reflect, graph, synthesize.
+
+![Live pipeline](docs/landing/pipeline.gif)
+
+**3D denial-embedding vector search** — real claims cluster by department; a query fires a radar sweep and curved arcs trace the nearest neighbors.
+
+![3D vector search](docs/landing/vector-search.gif)
+
+**Live denial-analytics explorer** — always running: claims stream through and pulse the reason / department / payer / status bars, with cross-filtering and a human-in-the-loop review queue.
+
+![Analytics explorer](docs/landing/analytics.gif)
+
+**Claims terminal** — a CLI chatbot: agentic route, self-reflection, and a grounded, cited answer.
+
+![Claims terminal](docs/landing/terminal.gif)
+
+**GraphRAG payer explorer** — traverse `PAYER -> DEPARTMENT -> REASON`.
+
+![GraphRAG explorer](docs/landing/graph.png)
+
+**Security & governance** — PII/PHI redaction, input/output guardrails, evals, and VPN-gated data safety.
+
+![Security and governance](docs/landing/security.png)
+
+---
+
 ## Overview
 
 **ClaimsRAG Pro** upgrades the original quality-assurance RAG pipeline into a more production-ready data engineering and retrieval system. It remains **offline-first**, **transparent**, and **evaluation-friendly**, while adding operational capabilities that make it better suited for real usage with evolving claims data.

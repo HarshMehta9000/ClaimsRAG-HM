@@ -1,0 +1,16 @@
+node_modules/
+.next/
+out/
+.env
+.env.local
+.env*.local
+*.log
+.DS_Store
+.vercel/
+.netlify/
+next-env.d.ts
+
+# build artifacts
+*.tsbuildinfo
+server-*.log
+npm-install.log
